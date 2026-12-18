@@ -1,0 +1,17 @@
+grouping,group,n,defaults,observed rate,mean predicted,AUC
+Sex,female,3642,776,0.2131,0.2160,0.7888
+Sex,male,2358,551,0.2337,0.2369,0.7835
+Education,graduate school,2031,364,0.1792,0.1929,0.7936
+Education,high school,942,231,0.2452,0.2502,0.7672
+Education,other,91,10,0.1099,0.0839,0.5494
+Education,university,2936,722,0.2459,0.2418,0.7866
+Age,21-29,1907,455,0.2386,0.2292,0.7845
+Age,30-39,2274,445,0.1957,0.2141,0.7960
+Age,40-49,1274,296,0.2323,0.2267,0.7811
+Age,50+,545,131,0.2404,0.2432,0.7672
+Credit limit (NT$),140k-240k,1500,263,0.1753,0.1807,0.7720
+Credit limit (NT$),50k-140k,1529,378,0.2472,0.2447,0.7789
+Credit limit (NT$),over 240k,1442,190,0.1318,0.1517,0.7984
+Credit limit (NT$),up to 50k,1529,496,0.3244,0.3148,0.7280
+September status,late in September,1404,728,0.5185,0.4897,0.7091
+September status,not late in September,4596,599,0.1303,0.1431,0.6743
