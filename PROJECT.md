@@ -141,10 +141,10 @@ Tested with Python 3.12 on macOS (Apple silicon).
 python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-./run_all.sh
+bash run_all.sh
 ```
 
-`run_all.sh` runs the tests and then these scripts in order. The full run takes a few minutes on 8 cores.
+`bash run_all.sh` runs the tests and then these scripts in order. The full run takes a few minutes on 8 cores.
 
 | Step | Script | Output in `results/` |
 |---|---|---|
